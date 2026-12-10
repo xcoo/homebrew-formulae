@@ -17,3 +17,14 @@ or `brew tap xcoo/formulae` and then `brew install <formula>`.
 - [`papery`](papery.rb)
 
 [homebrew]: http://brew.sh/
+
+## Local Development of Homebrew Formulae
+
+``` bash
+$ brew tap-new local/debug
+Initialized empty Git repository in /opt/homebrew/Library/Taps/local/homebrew-debug/.git/
+$ brew trust local/debug
+Trusted tap: local/debug
+$ cp <Formulae>.rb "$(brew --repository local/debug)/Formula/"
+$ brew install local/debug/<Formulae>
+```
